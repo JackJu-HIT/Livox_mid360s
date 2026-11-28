@@ -87,7 +87,7 @@ ros2 topic hz /livox/lidar/pointcloud2
 启动 RViz2：
 
 ```bash
-rviz2 -d ~/Laser_mid/Livox_mid360s/config/display_point_cloud_ROS2.rviz
+rviz2 -d ~/Laser_mid/Livox_mid360s/display_point_cloud_ROS2.rviz
 ```
 
 本包的 RViz 配置订阅 `/livox/lidar/pointcloud2`。如果不用该配置，在 RViz2 中添加 **PointCloud2** 显示项，将 Topic 设为 `/livox/lidar/pointcloud2`，并将 Fixed Frame 设为 `livox_frame`。
